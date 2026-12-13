@@ -63,6 +63,5 @@ with gr.Blocks(title="Multilingual Scam Detection System") as demo:
 
 demo.launch(
     server_name="0.0.0.0",
-    server_port=7860,
-    auth=("admin", "scam123")
+    server_port=int(os.environ.get("PORT", 7860))
 )
